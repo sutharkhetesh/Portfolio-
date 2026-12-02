@@ -11,11 +11,9 @@ import { Experience } from "@/components/experience";
 import { Projects } from "@/components/projects";
 import { Contact } from "@/components/contact";
 import { Footer } from "@/components/footer";
-import { ResumeModal } from "@/components/resume-modal";
 import { CommandPalette } from "@/components/command-palette";
 
 export function Portfolio() {
-  const [isResumeOpen, setIsResumeOpen] = useState(false);
   const [isCommandPaletteOpen, setIsCommandPaletteOpen] = useState(false);
 
   const { scrollYProgress } = useScroll();
@@ -24,6 +22,10 @@ export function Portfolio() {
     damping: 30,
     restDelta: 0.001,
   });
+
+  const openResume = () => {
+    window.location.assign("/khetesh-suthar-resume.pdf");
+  };
 
   // Global keyboard shortcut listener for Cmd+K / Ctrl+K
   useEffect(() => {
@@ -55,12 +57,12 @@ export function Portfolio() {
         {/* Navigation Bar */}
         <Navbar 
           onOpenCommandPalette={() => setIsCommandPaletteOpen(true)}
-          onOpenResume={() => setIsResumeOpen(true)}
+          onOpenResume={openResume}
         />
 
         {/* Main Content Sections */}
         <main id="main-content" className="relative z-10">
-          <Hero onOpenResume={() => setIsResumeOpen(true)} />
+          <Hero onOpenResume={openResume} />
           <About />
           <Skills />
           <Experience />
@@ -70,20 +72,15 @@ export function Portfolio() {
 
         {/* Footer */}
         <Footer 
-          onOpenResume={() => setIsResumeOpen(true)}
+          onOpenResume={openResume}
           onOpenCommandPalette={() => setIsCommandPaletteOpen(true)}
         />
 
         {/* Global Modals */}
-        <ResumeModal 
-          isOpen={isResumeOpen} 
-          onClose={() => setIsResumeOpen(false)} 
-        />
-
         <CommandPalette 
           isOpen={isCommandPaletteOpen}
           onClose={() => setIsCommandPaletteOpen(false)}
-          onOpenResume={() => setIsResumeOpen(true)}
+          onOpenResume={openResume}
         />
       </div>
     </MotionConfig>

@@ -136,7 +136,7 @@ export const portfolio = {
       architectureNotes: "Built with React 19, Next.js 15 App Router, Framer Motion, Tailwind CSS v4, Resend email dispatch, and Prisma ORM.",
       highlights: [
         "Built with React 19, Next.js 15 App Router, and Framer Motion for 60fps animations.",
-        "Integrated interactive Command Palette (Cmd+K) and digital printable resume modal.",
+        "Integrated interactive Command Palette (Cmd+K) and downloadable resume PDF.",
         "Interactive live simulated ERP ledger widget with optimistic state updates.",
         "Complete theme switching with next-themes and CSS custom properties.",
       ],

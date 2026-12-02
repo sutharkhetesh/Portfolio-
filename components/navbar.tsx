@@ -202,7 +202,7 @@ export function Navbar({ onOpenCommandPalette, onOpenResume }: NavbarProps) {
                 type="button"
                 onClick={onOpenResume}
                 className="btn-secondary text-xs !py-2 !px-3 !rounded-xl inline-flex items-center gap-1.5"
-                title="View digital resume"
+                title="View resume PDF"
               >
                 <FileText size={13} className="text-[var(--lime)]" />
                 <span>CV</span>

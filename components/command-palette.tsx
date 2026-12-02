@@ -139,8 +139,8 @@ export function CommandPalette({ isOpen, onClose, onOpenResume }: CommandPalette
     // Actions
     {
       id: "act-resume",
-      title: "View Digital Resume / CV",
-      subtitle: "Printable single-page curriculum vitae",
+      title: "View Resume / CV",
+      subtitle: "Open Khetesh Suthar’s resume PDF",
       category: "Actions",
       icon: FileText,
       action: () => {

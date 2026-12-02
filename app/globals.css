@@ -336,25 +336,7 @@ textarea:focus-visible {
   color: var(--text-muted);
   border: 1px solid var(--line);
 }
-/* Print Stylesheet for Resume Modal */
 @media print {
-  body {
-    background: #ffffff !important;
-    color: #000000 !important;
-    font-family: system-ui, sans-serif !important;
-  }
-  header, footer, .ambient-canvas, #top, #about, #skills, #experience, #projects, #contact {
-    display: none !important;
-  }
-  .resume-print-area {
-    display: block !important;
-    position: static !important;
-    width: 100% !important;
-    padding: 0 !important;
-    margin: 0 !important;
-    box-shadow: none !important;
-    border: none !important;
-  }
   .no-print {
     display: none !important;
   }
@@ -1136,18 +1118,6 @@ footer .max-w-\[1240px\] {
   .cursor-glow, .skip-link {
     display: none !important;
   }
-  .resume-print-area {
-    max-height: none !important;
-    overflow: visible !important;
-  }
-  .resume-print-area > div {
-    overflow: visible !important;
-  }
-  .resume-print-area, .resume-print-area * {
-    color: #000 !important;
-    background: white !important;
-    box-shadow: none !important;
-  }
 }
 .premium-nav[data-scrolled="true"] .nav-shell {
   border-color: var(--line-strong);
@@ -1164,11 +1134,7 @@ footer .max-w-\[1240px\] {
   #contact button[aria-pressed] {
     min-height: 44px;
   }
-  .resume-print-area > div:first-child,
-  .resume-print-area > div:last-child {
-    flex-wrap: wrap;
-    gap: 12px;
-  }
+
   [aria-label="Search portfolio commands"] input {
     min-width: 0;
   }
@@ -1178,17 +1144,5 @@ footer .max-w-\[1240px\] {
   .nav-shell button {
     min-width: 44px;
     min-height: 44px;
-  }
-}
-
-@media print {
-  .resume-overlay {
-    position: static !important;
-    display: block !important;
-    overflow: visible !important;
-    padding: 0 !important;
-  }
-  .resume-print-area {
-    display: block !important;
   }
 }
